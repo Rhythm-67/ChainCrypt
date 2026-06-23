@@ -1,0 +1,8 @@
+# ChainCrypt — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+customtkinter>=5.2.0     # Modern beautiful GUI widgets
+cryptography>=41.0.0     # RSA, AES-256, digital signatures
+qrcode[pil]>=7.4.2       # QR code generation for key verification
+Pillow>=10.0.0            # Image handling (used by qrcode + customtkinter)
+plyer>=2.1.0              # Cross-platform OS push notifications
